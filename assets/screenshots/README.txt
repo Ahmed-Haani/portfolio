@@ -1,0 +1,1 @@
+Place your real project screenshots here. Example: lumivraft-home.webp. Then add a screenshots array to the matching project in projects.js: "screenshots": ["assets/screenshots/lumivraft-home.webp"]. The first image becomes the featured cover; all images appear in the project details. Use your own screenshots and remove any private information before publishing.
